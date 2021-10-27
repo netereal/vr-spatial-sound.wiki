@@ -1,4 +1,3 @@
-Welcome to the vr-spacial-sound wiki! 
 # vr-spatial-sound 
 A spatial sound simulation in VR to enhance hearing aid comparison.
 
