@@ -1,6 +1,11 @@
 # vr-spatial-sound 
 A spatial sound simulation in VR to enhance hearing aid comparison.
 
+## The Team
+Maria Novik: Ukraine.
+and
+Fabian Baumann: German. 28. Hearing aid professional and owner of the hoerportal24 hearing aid fitting concept practiced in the local store in Ingolstadt. 
+
 ## The Motivation 
 Showing the value of hearing aids to a customer with hearing loss can be quite a challenge. Because of how our brain works patients with hearing loss get used to hearing their surrounding with hearing loss. Even with hearing loss a car driving by or the sound of birds and even the voice of loved once are getting normal again duo to the ability to adapt to the new way of hearing. At first this seems to be a good thing, but speech has its fixed frequency range. Therefore, understanding is a major problem with hearing loss. A hearing aid brings back the sounds using amplification of soft sounds per frequency range, but also by dumping high sounds that would mask speech. The problem here is that only in a very fixed scenario those advantages are perceptible in the short time a customer stays at the hearing aid store. Often it takes up to a month of training to accept the newly gained old way of hearing, because the brain needs to undo the adaption to the previously suffered hearing loss.  
 
