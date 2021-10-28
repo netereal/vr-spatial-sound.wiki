@@ -1,5 +1,6 @@
 # vr-spatial-sound 
-A spatial sound simulation in VR to enhance hearing aid comparison.
+VR Spatial Hearing Loss Demo
+to simulate how a person with hearing loss perceives the world as a simulation for the local hearing aid store hoerportal24 in Ingolstadt.
 
 ## The Team
 Maria Novik: Ukraine.
