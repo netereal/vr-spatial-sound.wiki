@@ -28,6 +28,9 @@ The outcome would be a first scene that enables the user to activate different s
 ## Goal 
 The finished project should be capable of being used as an evaluation tool to find out if this type of simulation can be used in a hearing aid store to help the customer experience a hearing loss in a simple and fun way. Each object should emit a sound for normal hearing and if activated the sound for the simulated hearing loss. This can be achieved by creating a hearing loss filter for each sound.
 
+![Abstract surrounding with a bird that emits sound, as an example of an object for the special hearing loss simulation.](https://developers.google.com/vr/images/ObjectManipulation.png)
+Figure 2: Abstract surrounding with a bird that emits sound, as an example of an object for the special hearing loss simulation.
+
 ## Requirements 
 Hardware: The local store hoerportal24 will offer two VR headsets (Oculus Rift and Go) with controllers that can be used for the project. Furthermore, there is a pool of sound sources available under license (only used for demos inside this specific store) that can be used for the project. 
 
