@@ -19,6 +19,8 @@ The user should be able to interact with objects such as a plate. The plate coul
 
 The surrounding must be abstract and rater simple to not generate the illusion of an actual outside scene but a simulation that can be exited any time. 
 
+![The drill emits a sound only when placed on the pallet. Therefore the user gets a feeling of missing feedback when using tools or handling plates.](https://roadtovrlive-5ea0.kxcdn.com/wp-content/uploads/2019/08/vr-drill.jpg)
+Figure 1: The drill emits a sound only when placed on the pallet. Therefore the user gets a feeling of missing feedback when using tools or handling plates.
 
 ## Outcome 
 The outcome would be a first scene that enables the user to activate different sound sources and speech coming from a person in front of the user. The user should be able to walk around in the abstract area and interact with some of the objects. It shall be possible to toggle between normal hearing and hearing loss, to quickly point out the differences.  
