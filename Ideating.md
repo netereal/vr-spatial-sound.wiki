@@ -3,7 +3,7 @@ VR Spatial Hearing Loss Demo
 to simulate how a person with hearing loss perceives the world for the local hearing aid store hoerportal24 in Ingolstadt.
 
 ## Team
-Maria Novik: Ukraine, 23, UX Design Masters Student. Web design specialist, past Web-developer. Bachelor's degree focused on Computer Science.
+Maria Novik: Ukraine. 23. UX Design Masters Student. Web design specialist, past Web-developer. Bachelor's degree focused on Computer Science.
 
 Fabian Baumann: German. 28. UX Design Masters Student. Hearing aid professional and owner of the hoerportal24 hearing aid fitting concept practiced in the local store in Ingolstadt. 
 
