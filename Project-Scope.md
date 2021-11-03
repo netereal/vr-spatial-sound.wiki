@@ -1,1 +1,1 @@
-![](/kunden/homepages/6/d883872042/htdocs/hoerportal24_org/temp/Persona_Eva.PNG)
+![](https://mein.ionos.de/save?__frame=_top&__sendingdata=1&filepath=%2Fhoerportal24_org%2Ftemp%2FPersona_Eva.PNG)
