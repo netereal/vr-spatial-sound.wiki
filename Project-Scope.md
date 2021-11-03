@@ -8,4 +8,14 @@
 ![](https://hoerportal24.de/temp/UserStory_Nick.PNG)
 ![](https://hoerportal24.de/temp/Storyboard_Nick.PNG)
 
+
 # Project Requirements
+To meet the project goal we need to fulfill the following requirements:
+
+## Software and Hardware
+
+## Interaction Techniques
+
+## Planned Implementation
+
+## Assignment of Work Packages
