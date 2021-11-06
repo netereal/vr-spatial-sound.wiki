@@ -20,20 +20,20 @@ Software: As of the software VR lab, Unity, Microsoft Visual Studio and 3DS MAX 
 
 ## Interaction Techniques
 Here we list some ideas for interaction, that we may use for our project. The exact interaction will be defined during prototyping.
-*Visor heads-up display: in heads-up display (HUD), the user
+* Visor heads-up display: in heads-up display (HUD), the user
 interface canvas appears at the same spot in front of the eyes
 regardless of head movement
-*Reticle cursors: a pointer cursor
+* Reticle cursors: a pointer cursor
 is used to choose things in the scene
-*Windshield HUD: this is a pop-up panel floating in 3D space like a
+* Windshield HUD: this is a pop-up panel floating in 3D space like a
 the windshield in a cockpit.
-*Game element UI: the canvas is in the scene as a part of the
+* Game element UI: the canvas is in the scene as a part of the
 gameplay, like a scoreboard in a stadium
-*Info bubble: This is a UI message that is attached to objects in the
+* Info bubble: This is a UI message that is attached to objects in the
 scene, like a thought bubble hovering over a character's head
-*In-game dashboard: This is a control panel that is a part of the
+* In-game dashboard: This is a control panel that is a part of the
 gameplay, usually at waist or desk height
-*Wrist-based menu palette: With two-handed input controllers, one
+* Wrist-based menu palette: With two-handed input controllers, one
 hand can hold a menu palette while the other makes selections and
 uses the selected tool
 
