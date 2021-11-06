@@ -16,26 +16,47 @@ To meet the project goal we need to fulfill the following requirements:
 
 ## Software and Hardware
 Hardware: The local store hoerportal24 will offer two VR headsets (Oculus Rift and Go) with controllers that can be used for the project. Furthermore, a pool of sound sources available under license (only used for demos inside this specific store) can be used for the project.
-Software: As of the software Unity and 3DS MAX will be used.
+Software: As of the software VR lab, Unity, Microsoft Visual Studio and 3DS MAX will be used.
 
 ## Interaction Techniques
-[is it possible to grab a plate or glass and smash it to the ground? with emitted sound... otherwise, approach activation only is fine.]
+Here we list some ideas for interaction, that we may use for our project. The exact interaction will be defined during prototyping.
+*Visor heads-up display: in heads-up display (HUD), the user
+interface canvas appears at the same spot in front of the eyes
+regardless of head movement
+*Reticle cursors: a pointer cursor
+is used to choose things in the scene
+*Windshield HUD: this is a pop-up panel floating in 3D space like a
+the windshield in a cockpit.
+*Game element UI: the canvas is in the scene as a part of the
+gameplay, like a scoreboard in a stadium
+*Info bubble: This is a UI message that is attached to objects in the
+scene, like a thought bubble hovering over a character's head
+*In-game dashboard: This is a control panel that is a part of the
+gameplay, usually at waist or desk height
+*Wrist-based menu palette: With two-handed input controllers, one
+hand can hold a menu palette while the other makes selections and
+uses the selected tool
+
 
 ## Planned Implementation
 We plan to develop the project in an Agile way by setting up short sprints and delivering an increment. Here is an outline for the upcoming sprints:
 * Set up source control with git for working in a team.
-* Prepare a demo that contains simple objects that after touching produce sounds, which is a basis for our interaction.
+* Prepare a demo that contains simple interactable objects with spatial sound, which is a proof of concept.
 * Create 3D models for a user interface in 3D modeling software 3DS MAX.
 * Integrate the art created in Blender to the program in Unity.
-* Develop the UI Interactions in VR.
+* Define VR Interactable Objects and Spatial Sounds.
 * Create a mode for hearing loss simulation. This can be achieved by applying a hearing loss filter to each sound.
+* Develop the UI Interactions in VR.
 
 ## Assignment of Work Packages
-* Building an abstract scene with orientation points to place objects in - Maria Novik
-* Collecting and modifying audio data - Fabian Baumann
-* Determine fitting objects to map the sounds with - Fabian Baumann
-* Implement the objects into the scene - Maria Novik
-* Designing the welcome, instruction, and status messages - Fabian Baumann
-* Constructing the interface for the instructor to enable and disable the hearing loss experience for the user - Fabian Baumann
-* Implementing interaction elements - Maria Novik
-* [more? pls add]
+* Preparing proof of concept demo. - Maria Novik
+* Prototype user interface elements. - Fabian Baumann
+* Prototype where and when UI is displayed on canvas and how the user interacts with it. - Fabian Baumann
+* Prototype the interface for enabling and disabling hearing loss experience for the user. - Fabian Baumann
+* Determine fitting objects to map the sounds with - Maria Novik & Fabian Baumann
+* Design World Space and Interactables in 3D. - Maria Novik
+* Implement 3D models into VR Environment. - Maria Novik
+* Implement VR Interactable Objects. - Maria Novik
+* Implement spatial audio into a VR environment. - Maria Novik
+* Designing and implementing the welcome, instruction, and status messages - Fabian Baumann
+* Implementing the user interface elements in World Space - Fabian Baumann
