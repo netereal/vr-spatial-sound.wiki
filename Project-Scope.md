@@ -49,6 +49,7 @@ We plan to develop the project in an Agile way by setting up short sprints and d
 * Develop the UI Interactions in VR.
 
 ## Assignment of Work 
+![Assignment of work](https://github.com/netereal/vr-spatial-sound/blob/main/Assignment-of-work.jpg)
 * Preparing proof of concept demo. - Maria Novik
 * Prototype user interface elements. - Fabian Baumann
 * Prototype where and when UI is displayed on canvas and how the user interacts with it. - Fabian Baumann
