@@ -1,4 +1,3 @@
-# Proof of concept 
 ## Description of the scene 
 * Simple room that doesn’t distract the user from the objects 
 * White walls without any details 
@@ -57,6 +56,10 @@
 
 `Playing constant bird sound `
 
+# Implementation progress
+
+### 3D Modeling
+3D modeling was done using 3DsMax software in combination with Corona. The resulting model is shown on images below: 
 
 
 to be continued...
