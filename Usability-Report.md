@@ -1,1 +1,1 @@
-hi
+We conducted a small usability study with four students. In order to collect qualitative and quantitative data we created a survey followed by a semi-structured interview.
