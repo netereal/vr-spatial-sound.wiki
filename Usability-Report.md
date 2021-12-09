@@ -63,3 +63,15 @@ The SUS was completely filled out by all of the four participants. The overall s
 ## Demonstration of hearing loss
 Two participants said yes, because you can hear a clear difference between the objects with hearing loss sound and the natural sounding ones. Dull and muffled compared to the normal ones with richer sound. One of the participants saw the impairment a hearing loss generates only partially clear. The plates work fine, but the differentiation of the birds was not that clear because from a temporal point of view they where to far apart. The participant suggested that using some kind of toggle option on the object itself would help with that issue.
 ![](https://hoerportal24.de/temp/Result3.png)
+
+## Further Results from the follow-up Interview
+* 
+
+# Results and Interpretation
+In general it seems that the hearing loss demo is a great way to make people aware of hearing loss. The scene however needs to further improved in order to optimize the experience the user has. Multiple sounds played from different objects in the same room at the same time make it hard for the user to distinguish between the different sources and recognize the hearing loss. Because that is exactly what happens in real life the demo must isolate the different sounds and make it possible for the user to listen closely to one specific object. Using the color coding for the plate seems to be a great way of quickly demonstrating the difference. Having sounds located in different positions makes it even more impressive because of the 3D audio impression generated. The SUS score of 71.875 shows a very good basis to work on. The two worst rated categories "I think that I would like to use this app frequently." and "I think that I would need assistance to be able to use this app." can be addressed by looking at the goal of the concept itself. The demo is aimed to be used in a hearing store together with a supervisor. Therefore at this stage the application is neither planed to be used regularly nor it is aimed getting used by the unexperienced user without a support staff. The results show that our prototype is capable of meeting our initial goal. Demonstrating a hearing loss to a normal hearing person in a hearing aid store context.
+
+# Further Work
+The resulting steps are:
+* Change the behavior of sound sources to better differentiate between them.
+* Optimize the radio with hearing loss mode and speech, as well as a mute option.
+* Let the bird react to the approaching participant instead of singing constantly.
