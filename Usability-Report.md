@@ -12,3 +12,6 @@ To put the above ratings into context we added concrete questions that are aimed
 With the semi-structured interview we discussed topics that came up during the demo of our prototype and explored them further. The participant was asked to talk about his experience in general and explain behavior observed by the interviewer during the demo. Those interviews gave very important insights that are listed in this usability report.
 
 # Evaluation
+In this section we want to show our raw results collected with the questionnaire. Interpretation and findings of those results will be summarized in the next chapter.
+![](https://hoerportal24.de/temp/Results1.png)
+![](https://hoerportal24.de/temp/Result2_SUSscore.png)
