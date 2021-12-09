@@ -13,6 +13,7 @@ With the semi-structured interview we discussed topics that came up during the d
 
 # Evaluation
 In this section we want to show our raw results collected with the questionnaire. Interpretation and findings of those results will be summarized in the next chapter.
+
 ## Overall Impression
 ### Experience
 * 3x good
@@ -43,4 +44,5 @@ The diagram below shows the original export from Google Forms.
 ![Original export from Google Forms](https://hoerportal24.de/temp/Results1.png)
 
 ## System Usability Scale (SUS)
+The SUS was completely filled out by all of the four participants. The overall score is 71.875 out of possible 100 points, which makes it a good usability, with the possibility to improve it. Insights on aspects that must be improved will be listed in the following section.
 ![](https://hoerportal24.de/temp/Result2_SUSscore.png)
