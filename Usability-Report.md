@@ -58,7 +58,8 @@ The SUS was completely filled out by all of the four participants. The overall s
 * Playing all of the constant sounds (radio, bird) simultaneously confuses and makes it hard to distinguish between sounds (3x)
 
 ## Behavior of the application in general
-* Nothing unexpected happens (3x)
+* Nothing unexpected happened (3x)
 
 ## Demonstration of hearing loss
+Two participants said yes, because you can hear a clear difference between the objects with hearing loss sound and the natural sounding ones. Dull and muffled compared to the normal ones with richer sound. One of the participants saw the impairment a hearing loss generates only partially clear. The plates work fine, but the differentiation of the birds was not that clear because from a temporal point of view they where to far apart. The participant suggested that using some kind of toggle option on the object itself would help with that issue.
 ![](https://hoerportal24.de/temp/Result3.png)
