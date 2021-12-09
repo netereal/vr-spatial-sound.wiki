@@ -38,7 +38,9 @@ In this section we want to show our raw results collected with the questionnaire
 ### Function
 * 3x good
 * 1x very good
-![](https://hoerportal24.de/temp/Results1.png)
+
+The diagram below shows the original export from Google Forms.
+![Original export from Google Forms](https://hoerportal24.de/temp/Results1.png)
 
 ## System Usability Scale (SUS)
 ![](https://hoerportal24.de/temp/Result2_SUSscore.png)
