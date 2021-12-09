@@ -44,5 +44,21 @@ The diagram below shows the original export from Google Forms.
 ![Original export from Google Forms](https://hoerportal24.de/temp/Results1.png)
 
 ## System Usability Scale (SUS)
-The SUS was completely filled out by all of the four participants. The overall score is 71.875 out of possible 100 points, which makes it a good usability, with the possibility to improve it. Insights on aspects that must be improved will be listed in the following section.
+The SUS was completely filled out by all of the four participants. The overall score is 71.875 out of possible 100 points, which makes it a good usability, with the possibility to improve it. Insights on aspects that must be improved will be listed in the following section. It being a first prototype and considering the technical constraints needs to be heeded.
 ![](https://hoerportal24.de/temp/Result2_SUSscore.png)
+
+## Likes and Dislikes
+### Those are the aspects listed participants did especially like:
+* Idea overall
+* Room design
+* Color distinction between hearing loss object and the real sounding ones works very good (2x)
+* Impression of 3D Audio with the radio localization
+
+### Those are the aspects listed participants did not like:
+* Playing all of the constant sounds (radio, bird) simultaneously confuses and makes it hard to distinguish between sounds (3x)
+
+## Behavior of the application in general
+* Nothing unexpected happens (3x)
+
+## Demonstration of hearing loss
+![](https://hoerportal24.de/temp/Result3.png)
