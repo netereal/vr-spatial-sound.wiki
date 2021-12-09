@@ -15,29 +15,29 @@ With the semi-structured interview we discussed topics that came up during the d
 In this section we want to show our raw results collected with the questionnaire. Interpretation and findings of those results will be summarized in the next chapter.
 ## Overall Impression
 ### Experience
-3x good
-1x very good
+* 3x good
+* 1x very good
 ### Immersion
-1x bad
-1x average
-2x very good
+* 1x bad
+* 1x average
+* 2x very good
 ### Learnability
-1x good
-3x very good
+* 1x good
+* 3x very good
 ### Guidance
-1x average
-1x good
-1x very good
+* 1x average
+* 1x good
+* 1x very good
 ### Interaction
-1x average
-1x good
-1x very good
+* 1x average
+* 1x good
+* 1x very good
 ### Design
-1x good
-2x very good
+* 1x good
+* 2x very good
 ### Function
-3x good
-1x very good
+* 3x good
+* 1x very good
 ![](https://hoerportal24.de/temp/Results1.png)
 
 ## System Usability Scale (SUS)
