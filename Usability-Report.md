@@ -1,5 +1,5 @@
 # Study Setup
-We conducted a small usability study with four students. In order to collect qualitative and quantitative data we created a questionnaire followed by a semi-structured interview.
+We conducted a small usability study with four students. The prototype was a fully functional MVP version. Because of hardware restraints we had to present the demo on screen, but provided headphones for the participants to experience the sound. Because our project is mainly focused on the 3D audio aspect of VR we see little effect of not having the demo on the VR headset at this stage. In order to collect qualitative and quantitative data we created a questionnaire followed by a semi-structured interview.
 
 ## Questionnaire 
 For the questionnaire we used a matrix letting the user rate different aspects on a five steps scale from very bad to very good. The aspects including immersion and interaction among others are shown in the picture below.
@@ -9,3 +9,6 @@ PIC
 To put the above ratings into context we added concrete questions that are aimed to discover further insights. We asked about aspects the participant likes and does not like and why. Also we asked if any behavior of the prototype was unexpected to them and why. As for the last question we wanted to make sure our prototype is capable of demonstrating the impairment of a hearing loss and asked the participants it that goal was fulfilled, partially fulfilled or completely missed and why, respectively why not.
 
 ## Semi-structured Interview
+With the semi-structured interview we discussed topics that came up during the demo of our prototype and explored them further. The participant was asked to talk about his experience in general and explain behavior observed by the interviewer during the demo. Those interviews gave very important insights that are listed in this usability report.
+
+# Evaluation
