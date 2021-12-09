@@ -65,7 +65,14 @@ Two participants said yes, because you can hear a clear difference between the o
 ![](https://hoerportal24.de/temp/Result3.png)
 
 ## Further Results from the follow-up Interview
-* 
+* Listening to sounds you know makes it easier to recognize the hearing loss.
+* Impairments are on a spectrum, show them.
+* Spatial sound not perfect. Room reflections are missing.
+* Add a speech signal to the radio.
+* Give some kind of visual representation of the sounds (show a frequency spectrum).
+* UI would make the demo more complicated and less straight forward. Interaction elements on the objects are fine.
+* Bird in hearing loss mode was barely hearable for one participant. Could indicate hearing loss.
+* Toggling the bird between hearing loss an normal sound would be better than having two simultaneously singing.
 
 # Results and Interpretation
 In general it seems that the hearing loss demo is a great way to make people aware of hearing loss. The scene however needs to further improved in order to optimize the experience the user has. Multiple sounds played from different objects in the same room at the same time make it hard for the user to distinguish between the different sources and recognize the hearing loss. Because that is exactly what happens in real life the demo must isolate the different sounds and make it possible for the user to listen closely to one specific object. Using the color coding for the plate seems to be a great way of quickly demonstrating the difference. Having sounds located in different positions makes it even more impressive because of the 3D audio impression generated. The SUS score of 71.875 shows a very good basis to work on. The two worst rated categories "I think that I would like to use this app frequently." and "I think that I would need assistance to be able to use this app." can be addressed by looking at the goal of the concept itself. The demo is aimed to be used in a hearing store together with a supervisor. Therefore at this stage the application is neither planed to be used regularly nor it is aimed getting used by the unexperienced user without a support staff. The results show that our prototype is capable of meeting our initial goal. Demonstrating a hearing loss to a normal hearing person in a hearing aid store context.
