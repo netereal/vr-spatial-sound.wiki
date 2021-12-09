@@ -19,7 +19,7 @@ Hardware: The local store hoerportal24 will offer two VR headsets (Oculus Rift a
 Software: As of the software VR lab, Unity, Microsoft Visual Studio and 3DS MAX will be used.
 
 ## Interaction Techniques
-Here we list some ideas for interaction, that we may use for our project. The exact interaction will be defined during prototyping.
+Here we list some ideas for interaction, that we may use for our project. The exact interaction will be defined during the prototype phase.
 * Visor heads-up display: in a heads-up display (HUD), the user
 interface canvas appears at the same spot in front of the eyes
 regardless of head movement
