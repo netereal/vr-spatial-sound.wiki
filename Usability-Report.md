@@ -1,4 +1,4 @@
-# Study Setup
+# Study Setup 
 We conducted a small usability study with four students. The prototype was a fully functional MVP version. Because of hardware restraints we had to present the demo on screen, but provided headphones for the participants to experience the sound. Because our project is mainly focused on the 3D audio aspect of VR we see little effect of not having the demo on the VR headset at this stage. In order to collect qualitative and quantitative data we created a questionnaire followed by a semi-structured interview.
 
 ## Questionnaire 
