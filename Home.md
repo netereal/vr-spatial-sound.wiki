@@ -1,7 +1,5 @@
 Welcome to the vr-spacial-sound wiki!
-VR Spatial Hearing Loss Demo to simulate how a person with hearing loss perceives the world for the local hearing aid store hoerportal24 in Ingolstadt.
-
-***
+_VR Spatial Hearing Loss Demo to simulate how a person with hearing loss perceives the world for the local hearing aid store hoerportal24 in Ingolstadt._
 
 You are welcome to check up our Wiki to discover more about the project😊! 
 *  [01 Ideation wiki](https://github.com/netereal/vr-spatial-sound/wiki/Ideating) 
