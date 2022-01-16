@@ -1,6 +1,11 @@
-Welcome to the vr-spacial-sound wiki!
-VR Spatial Hearing Loss Demo to simulate how a person with hearing loss perceives the world for the local hearing aid store hoerportal24 in Ingolstadt.
+## The list of improvements:
+* Better modeling of the acoustics of the room by adjusting early reflections and reverb
+* Script for making a bird play sound when the ray of the XR rig is pointed towards the bird.
+* Significant design improvements 
+* Adding animated tree.
+* Adding welcome speech guide and ambient sound effects.
+* Better locomotion system.
 
-***
-
-At the moment we finished the ideation phase, check up the [Ideation wiki](https://github.com/netereal/vr-spatial-sound/wiki/Ideating) to discover our Idea and Motivation for the project😊
+The bird.
+Participants advised making a bird interactable as well. So, now the bird produces a sound when the user points XR rig on it. This is a short recording how the VR game eventually looks like.
+![Outcome](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/GIF%20Recording%202022-01-16%20at%2010.34.41%20PM.gif)
