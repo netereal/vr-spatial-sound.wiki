@@ -11,4 +11,4 @@ You are welcome to check up our Wiki to discover more about the project😊!
 [05 Final Improvements](https://github.com/netereal/vr-spatial-sound/wiki/Final-Improvements)
 [06 Lessons Learned](https://github.com/netereal/vr-spatial-sound/wiki/Lessons-Learned)
 
-(https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/preview.png)
+![](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/preview.png)
