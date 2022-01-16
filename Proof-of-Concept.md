@@ -27,9 +27,9 @@ We were quite satisfied with the result and decided to move on to setting up the
 
 ### Audio 
 We looked up the audio with a free license and collected the audio for every interactable object (bird, plates, radio, etc.). With the help of software, we filtered out the high frequencies in accordance with the most common hearing loss that people can have (about 90% of hearing loss is like that). You can compare the difference below:
-![](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/small_ceramic_break.mov)
-![](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/small_ceramic_break_loss.mov)
+https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/small_ceramic_break.mov
+2
 
 ### Interactables
-So, the intention was to play a sound when the plate hits the ground. We divided the plates into blue and red ones. Blue ones, when breaking, make a normal sound. The red ones have a hearing loss filter applied and showcase how a person with hearing loss perceives the high-peached sound. For that, we created a class "CollisionAudioPlay" that plays the sound that is attached to an object upon colliding. For each plate we attached the sound and the script.
+So, the intention was to play a sound when the plate hits the ground. We divided the plates into blue and red ones. Blue ones, when breaking, make a normal sound. The red ones have a hearing loss filter applied and showcase how a person with hearing loss perceives the high-peached sound. For that, we created a class "CollisionAudioPlay" that plays the sound that is attached to an object upon colliding. For each plate, we attached the sound and the script.
 
