@@ -13,4 +13,4 @@ Participants advised making a bird interactable as well. So, now the bird produc
 ![Outcome](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/GIF%20Recording%202022-01-16%20at%2010.34.41%20PM.gif)
 
 
-![Video recording](https://www.youtube.com/watch?v=ymwRbyFOjpA&ab_channel=MariaNovik)
+[Video recording](https://www.youtube.com/watch?v=ymwRbyFOjpA&ab_channel=MariaNovik)
