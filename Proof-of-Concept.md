@@ -10,8 +10,6 @@ So we started our implementation by creating an environment. 3D modeling was don
 ![](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/room_01.png)
 ![](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/room_02.png)
 ![](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/room_03.png)
-![](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/room_04.png)
-![](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/room_05.png)
 ![](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/room_06.png)
 ![](https://github.com/netereal/vr-spatial-sound/blob/main/wiki_imgs/room_07.png)
 
